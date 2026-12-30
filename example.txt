@@ -1,0 +1,7 @@
+AAA minus BBB | 13 matched laps
+Excluded 2 | start or flagged
+Excluded 1 | traffic
+Excluded 1 | compound or age mismatch
+Excluded 1 | missing lap
+Median paired difference | -0.1600 s
+Negative favors AAA, positive favors BBB
